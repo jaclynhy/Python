@@ -1,4 +1,4 @@
-# Introduction to Python course (JetBrains Academy version)
+# Introduction to Python course 
 [![official JetBrains project](http://jb.gg/badges/official.svg)](https://confluence.jetbrains.com/display/ALL/JetBrains+on+GitHub)
  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 <a href="https://academy.jetbrains.com/course/16630-introduction-to-python?=fromGitHub" target="_blank">
